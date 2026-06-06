@@ -1,4 +1,4 @@
-# CPU simulator
+# CPU Simulator
 
 I made this project during a CPSC121 lab and it follows the spec of the CPU defined in the lab instructions.
 
